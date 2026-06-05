@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "e03b107c-55e9-4112-bc76-6719094d262d",
+      "name": "Joaquino soares silva",
+      "email": "joaquino@gmail.com",
+      "passwordHash": "$2a$10$ZDX3OuaiLdBYW/T3f9f9/OpgUdChBiNkGv619c4Mrkmga666pdlhy",
+      "createdAt": "2026-06-05T21:32:32.076Z"
+    }
+  ],
+  "charges": [
+    {
+      "id": "fe8bd45a-d1b8-4c61-b0e2-dca601bbc76a",
+      "userId": "e03b107c-55e9-4112-bc76-6719094d262d",
+      "customerName": "Luis",
+      "customerPhone": "8399912390",
+      "customerDocument": "10293-01231",
+      "amount": 0.1,
+      "description": "teste",
+      "dueDate": "2026-06-12",
+      "slug": "luis-fe8bd45a",
+      "status": "paid",
+      "paidAt": "2026-06-05T21:36:42.008Z",
+      "createdAt": "2026-06-05T21:35:39.026Z",
+      "gateway": "confrapix",
+      "gatewayChargeId": "fe8bd45a-d1b8-4c61-b0e2-dca601bbc76a",
+      "pixCopyPaste": "00020126580014BR.GOV.BCB.PIX0136fe8bd45a-d1b8-4c61-b0e2-dca601bbc76a5204000053039865400.105802BR5913LUIS6008CABEDELO621005062606126304ABCD",
+      "qrCodeDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADECAYAAADApo5rAAAAAklEQVR4AewaftIAAAj6SURBVO3BQY4kx7IgQVVH3f/KOo2/cNgqgEBmNck3JmJ/sNb6P4e11nVYa12HtdZ1WGtdh7XWdVhrXYe11nVYa12HtdZ1WGtdh7XWdVhrXYe11nVYa12Htdb1w4dU/qaK36TypOKJypOKSeVJxaTypGJSmSomlTcqJpWpYlL5myo+cVhrXYe11nVYa10/fFnFN6k8UZkqJpVPVEwqU8VUMal8U8UbFZPKVDGpTBWTylTxRsU3qXzTYa11HdZa12Gtdf3wy1TeqHij4o2KJypPKiaVT1Q8UZkqnqhMFVPFpDJVTCpTxaQyVbyh8kbFbzqsta7DWus6rLWuH/7HqDxRmSreUPmEylQxqUwVk8pUMVVMKlPFVDGpTBWTylTxv+Sw1roOa63rsNa6fviPU5kqJpWpYlL5RMWk8qRiUpkqJpVvUpkqpor/nx3WWtdhrXUd1lrXD7+s4jdVTCpTxRsV31TxhsobKk8qJpVJ5RMqU8UbFf8mh7XWdVhrXYe11vXDl6n8TSpTxaQyVbyhMlVMKlPFpDJVPKmYVKaKSWWqmFSmikllqphUpopJ5Q2Vf7PDWus6rLWuw1rrsj/4H6LyRsWkMlU8UZkqJpUnFZPKVDGpTBWTyhsVk8obFf9LDmut67DWug5rreuHD6lMFZPKVDGpTBWTylTxRsUnVKaKNyqeqEwVTyomld9U8URlqnhDZap4ojJVfNNhrXUd1lrXYa11/fAPq3hS8UbFpPKkYqr4hMpU8aTiDZWp4onKE5WpYlJ5UjGpTBWTyhOVqeJvOqy1rsNa6zqsta4fvkxlqnii8kbFpPKkYlJ5ojJVPKl4ojJVPFF5UjGpvFHxiYpPVEwqU8Wk8kRlqvjEYa11HdZa12Gtdf3woYonKk8qJpWpYlKZKp6oTBWTylTxhspU8ZtUpopJ5TepTBVvqDxRmSomld90WGtdh7XWdVhrXT98SOWNiknlicpU8UTlm1SeVHxC5Y2KSWWqmFQmlX9SxRsqTyq+6bDWug5rreuw1rrsDz6gMlV8QmWqmFSeVDxReaNiUnmjYlKZKiaVqWJSmSomlW+qmFSeVDxRmSomlanibzqsta7DWus6rLWuH75M5UnFpDJVTCpTxRsqTyqeqLxR8aRiUpkqnlRMKlPFJ1QmlX+SylQxqUwVnzista7DWus6rLWuHz5UMak8UZkqJpWpYlKZKiaVqWJSeaIyVTxReUNlqphUpopJ5YnKVDGpTBVTxSdUpoonKv8mh7XWdVhrXYe11vXDh1SeVHxC5YnKVPGkYlKZKiaVJxWTylTxRGWqmFSeVDxRmSqeqDypmFSmikllqphUpop/0mGtdR3WWtdhrXX98GUVk8pUMak8qXhDZaqYVN6omFQ+UTGpPKmYVP6miicVk8pU8YbKP+mw1roOa63rsNa6fviXU5kqJpWp4hMqb6hMFZPKVPGGylQxqUwVb6hMFZPKVPGkYlL5porfdFhrXYe11nVYa132B1+k8qTiicpUMak8qZhUpopJ5UnFGypvVEwqU8WkMlVMKt9U8U0qn6j4TYe11nVYa12Htdb1w5dVTCqfUJkqnqi8UTGpTCpTxZOKSeWbKt6oeKIyVbyhMlV8U8UTlaniE4e11nVYa12Htdb1w4dUPqEyVTxReaPiExVvqDypeEPlScVUMak8qZhUpopJ5YnKVPGkYlJ5ojJVfNNhrXUd1lrXYa11/fBlFZPKGyrfpPIJlW9SmSqeVEwqT1SmiknlmyqeqEwVTyomlaniNx3WWtdhrXUd1lrXDx+qeEPlScUTlTcqJpU3Kt5Q+UTFN6l8QuUNlScqb1Q8UZkqPnFYa12HtdZ1WGtdP/zDKiaVNyomlTcqvqliUnlD5Q2VJxXfVDGpvFExqUwVk8pU8ZsOa63rsNa6Dmuty/7gF6m8UfGbVH5TxaQyVTxRmSqeqPymiknlScWk8qRiUpkq/qbDWus6rLWuw1rr+uFDKlPFGxWTypOKSWWqmFQ+UTGpPFH5JpWpYqp4ovKkYlKZVKaKSWVS+S87rLWuw1rrOqy1rh8+VDGpvKEyVXxCZar4popJ5W9SmSreqJhU3lCZKt5Q+YTKVPFNh7XWdVhrXYe11mV/8AGVb6qYVJ5UTCpPKiaVqWJSmSreUJkqJpWpYlJ5o2JSeaNiUpkqJpWpYlKZKv7NDmut67DWug5rrcv+4BepPKn4m1SmiicqU8UTlX9SxROVqWJSeVLxRGWqeEPlScVvOqy1rsNa6zqstS77gw+oTBWTylTxROUTFU9UnlQ8UXlS8QmVqeKJylTxm1T+poonKlPFJw5rreuw1roOa63rhw9VTCpPVN6oeKIyqUwVU8UnKiaVSeWNit+k8kbFpDJVTCpTxaTyX3JYa12HtdZ1WGtdP3xIZap4ovKGylTxpOITKk8qpopPqEwVT1SeqEwVk8pUMalMFW+ofKJiUpkqftNhrXUd1lrXYa112R/8h6m8UTGpPKmYVKaKJypPKiaVJxWTylTxROVJxaTyRsUbKt9U8YnDWus6rLWuw1rr+uFDKn9TxVTxRGVS+U0qU8Wk8jepvKHypGJSeaIyVXyiYlL5psNa6zqsta7DWuv64csqvknlmyp+U8VvUnmiMlU8UXlS8YmK/5LDWus6rLWuw1rr+uGXqbxR8YbKVDFVTCqfqJhUpoo3VKaKJyqfUJkqJpVPqHxTxd90WGtdh7XWdVhrXT/8x1VMKk8qJpVPVHyiYlJ5UvGGylTxpOKJylQxqUwVk8pUMak8UZkqvumw1roOa63rsNa6fviPU/lExRsqU8UTlaniScWk8obKE5Wp4onKVDGpPFGZKiaVqWJSmSomlaniE4e11nVYa12Htdb1wy+r+E0Vk8pU8ZtUpopPqPybVDypmFTeqJhU3qj4psNa6zqsta7DWuuyP/iAyt9UMam8UTGpTBW/SeUTFZPKk4pJ5RMVk8qTiknljYonKlPFJw5rreuw1roOa63L/mCt9X8Oa63rsNa6Dmut67DWug5rreuw1roOa63rsNa6Dmut67DWug5rreuw1roOa63rsNa6Dmut6/8B0IDL0QybsckAAAAASUVORK5CYII=",
+      "rawGatewayResponse": {
+        "mocked": true,
+        "description": "teste"
+      }
+    }
+  ],
+  "webhookEvents": [
+    {
+      "id": "adfd4511-216a-4b16-b145-451a1feafc49",
+      "type": "confrapix_simulator",
+      "payload": {
+        "uuid": "fe8bd45a-d1b8-4c61-b0e2-dca601bbc76a",
+        "status": "succeeded",
+        "confirmed": true
+      },
+      "receivedAt": "2026-06-05T21:36:42.009Z"
+    }
+  ]
+}
